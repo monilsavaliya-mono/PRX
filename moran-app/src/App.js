@@ -248,7 +248,6 @@ export default function App() {
   const beta   = bFrac * betaC;
   const n0     = Math.min(Math.max(1, n0raw), N - 1);
   const Z      = useMemo(() => solveZ(N, k1, k2, beta), [N, k1, k2, beta]);
-  const mid    = N >> 1;
 
   /* peak of V */
   const nStar = useMemo(() => {
